@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Biodata</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f3f3;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .section {
+      margin: 20px 0;
+    }
+
+    .section h2 {
+      border-bottom: 2px solid #007bff;
+      color: #007bff;
+      padding-bottom: 5px;
+    }
+
+    .section p {
+      margin: 5px 0;
+    }
+
+    .photo {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .photo img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #007bff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My Biodata</h1>
+
+    <div class="">
+      <img src="<img src="https://your-image-link.jpg" />" alt="" />
+      <your-photo -->
+    </div>
+
+    <div class="section">
+      <h2>Personal Information</h2>
+      <p><strong>Name:</strong> Dhanesh </p>
+      <p><strong>Date of Birth:</strong> 10 January </p>
+      <p><strong>Gender:</strong> male</p>
+      <p><strong>Phone:</strong> +91-987654321</p>
+      <p><strong>Email:</strong> Dhanesh@example.com</p>
+      <p><strong>Address:</strong> #ffffff#ffffff, Rajasthan</p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      
+      <p><strong>12th:</strong> RBSE Board </p>
+      <p><strong>10th:</strong> RBSE Board </p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <p>✔ MS Office</p>
+      <p>ms excel<p>
+      <p>photography,video editing<p>
+      <p>✔ Typing (Hindi & English)</p>
+      <p>✔ Communication</p>
+      <p>neet <p>
+      <p> aiims paramedical<p>
+    </div>
+
+    <div class="section">
+      <h2>Languages</h2>
+      <p>Hindi, English,marwadi</p>
+    </div>always lerning new
+  </div>
+</body>
+</html>
